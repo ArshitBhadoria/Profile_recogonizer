@@ -6,7 +6,7 @@ const Display = (props) => {
     <div id="display">
       <div>
         <div id="contents">
-        <img src={props.profile?.avatar_url} alt="GitHub Avatar" />
+        <img src={props.profile?.avatar_url}/>
         <div>
             <a href={props.profile?.html_url} target="_blank" rel="noreferrer">
   <button>View Profile</button>

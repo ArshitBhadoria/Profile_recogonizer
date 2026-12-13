@@ -18,11 +18,27 @@ text-align:center;
 background-color:aqua;
 background-image:url("https://i.pinimg.com/1200x/29/df/1b/29df1bac4893a448fff00094dbcd6d7f.jpg");
 background-size:contain;
-
-
-
 border:2px solid black;
+    animation: slideUp 0.7s ease-out;
 }
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
 nav img{
   width:40px;
   height:40px;
@@ -120,7 +136,9 @@ form button:hover{
   width:50px;
   height:50px;
   border-radius: 50px;
-  border:2px solid purple
+  border:2px solid purple;
+  background-image:url("https://i.pinimg.com/736x/a5/1c/9a/a51c9af0dca29a878b949e9a692990fd.jpg");
+  background-size:contain;
 }
 #contents{
   display:flex;
