@@ -1,0 +1,186 @@
+body{
+  background-image: url("https://i.pinimg.com/736x/38/09/52/3809529c31b091adff0bb01012145ca6.jpg");
+background-color: brown;
+  background-size:contain;
+}
+#div0{
+  justify-content:center;
+  align-items: center;
+  display: flex;
+  margin:50px;
+  padding:20px;
+
+}
+#div1{
+width:700px;
+height:800px;
+text-align:center;
+background-color:aqua;
+background-image:url("https: //i .pinimg .com/ 1200ex / 29px /df/ 1b / 29df 1bac 4893a 448fff 94dbcd 6d 7f .jpgq;");
+background-size:contain;
+
+
+
+border:2px solid black;
+}
+nav img{
+  width:40px;
+  height:40px;
+  border-radius: 20px;
+}
+#nav{
+  width:700px;
+  height:40px;
+  background-color: black;
+  border-radius:0px;
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  text-align: center;
+  color:white;
+}
+#sym img{
+  width:35px;
+  height:25px;
+  border-radius:20px;
+  border:2px solid black;
+
+}
+#heading{
+  color:orange;
+  font-family: cursive;
+  font-weight:default;
+}
+#div1 p{
+  color:aqua;
+  font-family: cursive;
+  font-weight:default;
+
+}
+form input{
+  width:450px;
+  background-color:orange;
+  height:30px;
+  border-radius:10px;
+
+}
+form button{
+   border-radius:10px;
+  background-color:blueviolet;
+  height:30px;
+  width:90px;
+  color:white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+form input:hover{
+  transform:translateY(-5px);
+  scale:1.1;
+  transition-duration:0.3s;
+  box-sizing: border-box;
+   box-shadow: 0 5px 20px rgba(124, 58, 237, 0.15);
+
+
+}
+form button:hover{
+ scale:1.1;
+  transition-duration:0.3s;
+  box-sizing: border-box;
+   box-shadow: 0 5px 20px rgba(124, 58, 237, 0.15);
+}
+#display {
+  width: 650px;
+  min-height: 100px;
+  background-color: #191928;
+  color: #FFFFFF;
+  border: 1px solid #292940;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  box-shadow: 0 5px 20px rgba(124, 58, 237, 0.15);
+  box-sizing: border-box;
+  transition: 0.3s ease;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#display:hover {
+  transform: translateY(-5px);
+  border-color: #8B5CF6;
+}
+#display button{
+     border-radius:10px;
+  background-color:blueviolet;
+  height:30px;
+  color:white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#display img{
+  width:50px;
+  height:50px;
+  border-radius: 50px;
+  border:2px solid purple
+}
+#contents{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#list{
+  display: flex;
+  justify-items:space;
+  align-items: center;
+  gap:40px;
+  color:blue;
+}
+#repo{
+   width: 650px;
+  min-height: 100px;
+  background-color: #191928;
+  color: #FFFFFF;
+  border: 1px solid #292940;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  box-shadow: 0 5px 20px rgba(124, 58, 237, 0.15);
+  box-sizing: border-box;
+  transition: 0.3s ease;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+#repo form button{
+   border-radius:10px;
+  background-color:blueviolet;
+  height:30px;
+  width:500px;
+  color:white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#repo form button:hover{
+  transform: translateY(-8px);
+  
+}
+#btn {
+  background-color: #24292f;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(110, 64, 201, 0.2);
+}
+
+#btn:hover {
+  transform: translateY(-3px);
+  background-color: #6e40c9;
+}
+
+#btn:active {
+  transform: scale(0.96);
+}
