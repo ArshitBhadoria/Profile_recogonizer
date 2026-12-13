@@ -9,7 +9,7 @@ const Display = (props) => {
         <img src={props.profile?.avatar_url}/>
         <div>
             <a href={props.profile?.html_url} target="_blank" rel="noreferrer">
-  <button>View Profile</button>
+  <button id="view">View Profile</button>
 </a>
         </div></div>
         <h1>{props.profile?.name || props.profile?.login}</h1>

@@ -202,3 +202,10 @@ form button:hover{
 #btn:active {
   transform: scale(0.96);
 }
+#view:hover{
+  scale:1.1;
+  transform:translateY(-5px);
+  transition-duration: 0.5s;
+  color:aqua;
+
+}
