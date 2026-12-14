@@ -21,6 +21,7 @@ const App = () => {
   
   return (
     <div id="div0">
+      <div id="box"></div>
       <div id="div1">
         <Nav />
         
@@ -51,3 +52,4 @@ const App = () => {
 }
 
 export default App
+ 
